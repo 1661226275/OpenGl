@@ -1,0 +1,32 @@
+# ---- 构建产物 ----
+/build/
+/out/
+[Bb]uild/
+cmake-build-*/
+
+# ---- Visual Studio / VS Code 本地文件 ----
+.vs/
+*.user
+*.suo
+.vscode/
+
+# ---- 旧的手动工程残留（已弃用）----
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+[Xx]64/
+[Dd]ebug/
+[Rr]elease/
+
+# ---- 编译中间/输出文件 ----
+*.obj
+*.o
+*.exe
+*.lib
+*.dll
+*.pdb
+*.ilk
+
+# ---- 注意：external/ 下的第三方源码要提交，不要忽略 ----
+# 这里不写 external/ 的忽略规则，确保 glfw / glad 源码进入仓库
